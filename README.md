@@ -6,7 +6,7 @@
 ## 설치 (Claude Code에 두 줄)
 
 ```
-/plugin marketplace add neobsup-eng/ez-video-kit
+/plugin marketplace add https://github.com/neobsup-eng/ez-video-kit.git
 /plugin install ez-update-video-kit@ez-video-kit
 ```
 
