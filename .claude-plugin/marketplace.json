@@ -1,0 +1,14 @@
+{
+  "name": "ez-video-kit",
+  "owner": {
+    "name": "NEO-B 부동산이지 마케팅팀"
+  },
+  "plugins": [
+    {
+      "name": "ez-update-video-kit",
+      "source": "./plugins/ez-update-video-kit",
+      "description": "부동산이지 업데이트 영상(롱폼·쇼츠)을 마케팅팀과 같은 디자인으로 만드는 키트"
+    }
+  ],
+  "description": "부동산이지 업데이트 영상 디자인 키트 (마케팅팀·개발팀 공용)"
+}
